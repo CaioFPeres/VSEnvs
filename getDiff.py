@@ -12,7 +12,7 @@ def readEnv(name):
     
     return envSet
 
-commonenv = readEnv("commonEnvs.txt")
+commonenv = readEnv("commonEnv.txt")
 vsenv = readEnv("vsenv.txt")
 
 diffSet = vsenv - commonenv
